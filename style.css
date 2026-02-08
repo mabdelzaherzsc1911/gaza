@@ -1,0 +1,397 @@
+.nav-item  {
+margin-right: 20px;
+margin-left: 30px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.navbar-nav{
+    margin-left: 480px;
+}
+.hero-content-overlay{
+    top: 0;
+    background: rgba(0, 0, 0, .5);
+}
+    .hero-content-overlay h1 {
+        color: white;
+   font-size: 48px;
+    }
+     .hero-content-overlay h4 {
+   font-size: 22px;
+   color: white;
+    }
+    @media screen and (max-width: 992px) {
+    .hero-content-overlay p, .hero-slider .pagination-wrap, .hero-slider .swiper-button-next, .hero-slider .swiper-button-prev {
+        display: none;
+    }
+}
+@media screen and (max-width: 1200px) {
+    .hero-content-overlay p {
+        font-size: 14px;
+    }
+}
+.hero-content-overlay p {
+    font-weight: 500;
+    line-height: 1.8;
+}
+p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: white;
+}
+.flex-wrap {
+    -ms-flex-wrap: wrap!important;
+    flex-wrap: wrap !important;
+}
+.d-flex {
+    display: -ms-flexbox!important;
+    display: flex !important
+;
+}
+article, aside, dialog, figcaption, figure, footer, header, hgroup, main, nav, section {
+    display: block;
+}
+*, ::after, ::before {
+    box-sizing: border-box;
+}
+user agent stylesheet
+footer {
+    display: block;
+    unicode-bidi: isolate;
+}
+.hero-content-wrap {
+    position: relative;
+    color: #fff;
+}
+.hero-content-overlay .entry-footer a.btn {
+    color: #fff;
+}
+.btn.orange-border:hover, .btn.gradient-bg {
+    border-color: transparent;
+    background: -moz-linear-gradient(180deg, rgba(255,90,0,1) 0%, rgba(255,54,0,1) 100%);
+    background: -webkit-gradient(linear, left top, right top, color-stop(0%, rgba(255, 90, 0, 1)), color-stop(100%, rgba(1255, 54, 0, 1)));
+    background: -webkit-linear-gradient(180deg, rgba(255, 90, 0, 1) 0%, rgba(255, 54, 0, 1) 100%);
+    background: -o-linear-gradient(180deg, rgba(255,90,0,1) 0%, rgba(255,54,0,1) 100%);
+    background: -ms-linear-gradient(180deg, rgba(255,90,0,1) 0%, rgba(255,54,0,1) 100%);
+    background: linear-gradient(270deg, rgba(255, 90, 0, 1) 0%, rgba(255, 54, 0, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ff5a00', endColorstr='#ff3600',GradientType=1 );
+    color: #fff;
+}
+.btn {
+    padding: 18px 40px;
+    border: 2px solid #262626;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    color: #262626;
+    outline: none;
+}
+
+.mr-2 {
+    margin-right: .5rem !important;
+}
+.btn {
+    display: inline-block;
+    font-weight: 400;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    border: 1px solid transparent;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-radius: .25rem;
+    transition: background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;}
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      background-color: #fff;
+    }
+
+    .home-page-icon-boxes {
+      padding: 60px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap; /* مهم: يخلي العناصر تلف تحت بعض في الهاتف */
+    }
+
+    .icon-box {
+      background: #ecf2f5;
+      border-radius: 24px;
+      padding: 30px;
+      width: 300px;
+      text-align: center;
+      transition: all 0.35s;
+    }
+
+    .icon-box.active,
+    .icon-box:hover {
+      background: linear-gradient(270deg, rgba(255, 90, 0, 1) 0%, rgba(255, 54, 0, 1) 100%);
+      color: #fff;
+    }
+
+    .icon-box .entry-title {
+      font-size: 20px;
+      font-weight: bold;
+      margin: 20px 0 10px;
+    }
+
+    .icon-box .entry-content p {
+      font-size: 14px;
+      margin: 0;
+      color: #595858;
+    }
+
+    .icon-box.active .entry-content p,
+    .icon-box:hover .entry-content p {
+      color: #fff;
+    }
+
+    .icon-box figure {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin: 0 0 15px;
+    }
+
+    .icon-box figure img {
+      width: 40px;
+      height: auto;
+    }
+
+    /* ✅ Media Query لوضع الهاتف */
+    @media (max-width: 767px) {
+      .home-page-icon-boxes {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .icon-box {
+        width: 90%; /* تخلي البوكس ياخد أغلب عرض الشاشة */
+      }
+    }
+ .home-page-welcome {
+  padding: 80px 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+              url(C:\Users\RoYaA\Downloads\welcome.jpg.webp) no-repeat center center;
+  background-size: cover;
+  color: #fff;
+}
+
+
+.welcome-content {
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+.welcome-content .entry-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.welcome-content .entry-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.welcome-content .entry-footer .btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: linear-gradient(to right, #ff5a00, #ff3600);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 16px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.welcome-content .entry-footer .btn:hover {
+  background: linear-gradient(to left, #ff5a00, #ff3600);
+  color: #fff;
+}
+
+.home-page-welcome img {
+  max-width: 100%;
+  border-radius: 10px;
+  display: block;
+  margin: auto;
+}
+
+/* ✅ وضع الهاتف */
+@media (max-width: 768px) {
+  .welcome-content {
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .welcome-content .entry-title {
+    font-size: 28px;
+  }
+
+  .welcome-content .entry-content p {
+    font-size: 15px;
+  }
+
+  .welcome-content .entry-footer .btn {
+    margin: 20px auto;
+  }
+}
+.fund-raised {
+  margin-top: 30px;
+}
+
+.featured-fund-raised-bar {
+  position: relative;
+  height: 8px;
+  width: 100%;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.featured-fund-raised-bar .fill {
+  height: 100%;
+  display: block;
+  background-color: #ff5a00; /* اللون البرتقالي */
+  transition: width 1.5s ease-in-out;
+  border-radius: 10px;
+  position: relative;
+}
+
+.featured-fund-raised-bar .tipWrap {
+  position: absolute;
+  top: -18px;
+  height: 32px;
+  width: 100%;
+  pointer-events: none;
+}
+
+.featured-fund-raised-bar .tip {
+  position: absolute;
+  background-color: #ff5a00;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  top: -10px;
+}
+
+/* النص تحت الشريط */
+.progress-bar{
+    background-color:  #ff5a00;
+}
+.fund-raised-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 500;
+  font-size: 16px;
+  color: #333;
+}
+
+.fund-raised-total,
+.fund-raised-goal {
+  color: #555;
+}
+ .image-wrapper {
+      position: relative;
+      overflow: hidden;
+      border-radius: 5px;
+    }
+
+    .image-wrapper img {
+      transition: transform 0.3s ease;
+      display: block;
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .image-wrapper:hover img {
+      transform: scale(1.05);
+      z-index: 2;
+       top: 0;
+    background: rgba(0, 0, 0, .5);
+    }
+
+    .donate-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: #ff5a00 ;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      border: none;
+      opacity: 0;
+      transition: 0.4s ease;
+      z-index: 2;
+    }
+
+    .image-wrapper:hover .donate-btn {
+      opacity: 1;
+    }
+
+    .cause-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      height: 100%;
+    }
+.impact-section {
+  background-color: #fff;
+}
+
+.stats-icons img {
+  filter: brightness(0) saturate(100%) hue-rotate(10deg) invert(60%) sepia(70%) saturate(300%) hue-rotate(10deg);
+}
+
+.footer {
+  background: url('https://preview.colorlib.com/theme/thecharity/images/footer-bg.jpg.webp') no-repeat center;
+  background-size: cover;
+  background-color: #111;
+}
+
+.footer .text-orange {
+  color: orange;
+}
+
+.footer ul li {
+  margin-bottom: 0.5rem;
+  font-size: 14px;
+}
+
+.footer a {
+  color: white;
+  margin-right: 10px;
+}
+
+.footer a:hover {
+  color: orange;
+  text-decoration: none;
+}
+
+.btn-orange {
+  background-color: orange;
+  color: white;
+  border: none;
+}
+
+.btn-orange:hover {
+  background-color: darkorange;
+}
